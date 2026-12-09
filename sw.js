@@ -16,7 +16,10 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
+  const url = new URL(req.url);
   const isPage = req.mode === 'navigate';
+  // 其他頁面（例如 status.html）不經過這個 App 的快取，直接上網抓
+  if (isPage && !/\/my-tools\/(index\.html)?$/.test(url.pathname)) return;
   const key = isPage ? './index.html' : req;
   e.respondWith(
     caches.open(CACHE).then(async c => {

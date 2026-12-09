@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>工具總表</title>
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:">
+<style>
+:root{--bg:#f6f1e7;--card:#fffdf8;--ink:#2b2622;--sub:#6f655b;--line:#e6dccb;--accent:#c0623a;--ok:#4f7a4a;--wait:#b7862c;--off:#8a8178}
+@media (prefers-color-scheme:dark){:root{--bg:#1d1a17;--card:#27231f;--ink:#efe7dc;--sub:#b3a797;--line:#3a342d;--accent:#e08a5f;--ok:#8fb987;--wait:#e0b35c;--off:#9c9288}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,"PingFang TC","Noto Sans TC",system-ui,sans-serif;padding:20px 16px calc(32px + env(safe-area-inset-bottom))}
+header{max-width:640px;margin:0 auto 18px}
+h1{font-size:1.5rem;margin:0 0 4px}
+header p{margin:0;color:var(--sub);font-size:.9rem}
+main{max-width:640px;margin:0 auto;display:grid;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 16px 12px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+h2{font-size:1.15rem;margin:0 0 2px}
+.use{color:var(--sub);margin:0 0 10px;font-size:.95rem}
+.tag{flex:none;font-size:.78rem;font-weight:600;padding:3px 10px;border-radius:999px;border:1.5px solid currentColor;white-space:nowrap}
+.ok{color:var(--ok)}.wait{color:var(--wait)}.off{color:var(--off)}
+dl{margin:0;display:grid;grid-template-columns:4.2em 1fr;gap:6px 8px;font-size:.95rem}
+dt{color:var(--sub)}dd{margin:0}
+.next dd{font-weight:600}
+a.go{display:block;margin-top:12px;text-align:center;padding:11px;border-radius:12px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+footer{max-width:640px;margin:20px auto 0;color:var(--sub);font-size:.8rem;text-align:center}
+</style>
+</head>
+<body>
+<header>
+<h1>我的工具總表</h1>
+<p>更新於 2026-12-09 · 共 7 項</p>
+</header>
+<main>
+
+<section class="card">
+<div class="top"><h2>旅遊記帳</h2><span class="tag wait">待實測</span></div>
+<p class="use">出國記帳與分帳，拍日本收據自動辨識入帳（收據掃描已整合進來）。</p>
+<dl>
+<dt>位置</dt><dd>Android App（APK 在雲端資料夾）</dd>
+<dt>已決定</dt><dd>照片與文字只在手機處理，不上傳</dd>
+<dt>進度</dt><dd>v1.2.1：一張照片可拍多張收據、沒讀到合計會提示怎麼補</dd>
+</dl>
+<dl class="next"><dt>下一步</dt><dd>手機實測，把舊帳本搬進 App</dd></dl>
+</section>
+
+<section class="card">
+<div class="top"><h2>羽球分帳</h2><span class="tag ok">使用中</span></div>
+<p class="use">團員不同時間到離場，依比例分場地費。</p>
+<dl>
+<dt>已決定</dt><dd>不做雲端同步；維持現在配色</dd>
+<dt>進度</dt><dd>v2.7 上線中</dd>
+</dl>
+<dl class="next"><dt>下一步</dt><dd>無</dd></dl>
+<a class="go" href="https://residuehank-max.github.io/badminton/">開啟羽球分帳</a>
+</section>
+
+<section class="card">
+<div class="top"><h2>我的小工具</h2><span class="tag ok">使用中</span></div>
+<p class="use">收納自己做的網頁小工具連結，可自訂分類。</p>
+<dl>
+<dt>已決定</dt><dd>連結存在自己的試算表，不放公開網頁</dd>
+<dt>進度</dt><dd>已加到手機桌面</dd>
+</dl>
+<dl class="next"><dt>下一步</dt><dd>把新工具網址補進去</dd></dl>
+<a class="go" href="https://residuehank-max.github.io/my-tools/">開啟我的小工具</a>
+</section>
+
+<section class="card">
+<div class="top"><h2>藍牙體重紀錄</h2><span class="tag wait">測試中</span></div>
+<p class="use">連藍牙體重計，記錄體重。</p>
+<dl>
+<dt>已決定</dt><dd>只能用 Chrome 開</dd>
+<dt>進度</dt><dd>實體體重計測試中</dd>
+</dl>
+<dl class="next"><dt>下一步</dt><dd>確認測試結果</dd></dl>
+<a class="go" href="https://brilliant-hamster-ed47ff.netlify.app/">開啟體重紀錄（請用 Chrome）</a>
+</section>
+
+<section class="card">
+<div class="top"><h2>財管家</h2><span class="tag ok">使用中</span></div>
+<p class="use">Android 自動記帳，讀銀行通知入帳。</p>
+<dl>
+<dt>已決定</dt><dd>不連網路；解除安裝前先匯出 CSV</dd>
+<dt>進度</dt><dd>v1.6.1</dd>
+</dl>
+<dl class="next"><dt>下一步</dt><dd>無</dd></dl>
+</section>
+
+<section class="card">
+<div class="top"><h2>減重記熱量</h2><span class="tag off">暫時完成</span></div>
+<p class="use">兩人每天記飲食熱量，手機收通知。</p>
+<dl>
+<dt>進度</dt><dd>測試通過</dd>
+</dl>
+<dl class="next"><dt>下一步</dt><dd>暫時不需更新</dd></dl>
+</section>
+
+<section class="card">
+<div class="top"><h2>日文攝影文章</h2><span class="tag ok">使用中</span></div>
+<p class="use">把攝影文章翻成日文發到 note.com。</p>
+<dl>
+<dt>已決定</dt><dd>先存草稿，看過才公開</dd>
+<dt>進度</dt><dd>已公開 1 篇</dd>
+</dl>
+<dl class="next"><dt>下一步</dt><dd>等新文章</dd></dl>
+</section>
+
+</main>
+<footer>這頁只列公開資訊，沒有帳號與本機路徑。</footer>
+</body>
+</html>
